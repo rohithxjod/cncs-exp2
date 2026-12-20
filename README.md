@@ -13,7 +13,7 @@ To connect computers in multiple networks using Distance Vector Routing Protocol
 
 
 # NETWORK DIAGRAM:
-<img width="1600" height="1026" alt="WhatsApp Image 2026-12-09 at 11 05 25 AM" src="https://github.com/user-attachments/assets/31991e88-698b-4523-b877-58e5815a32f7" />
+<img width="2340" height="1379" alt="2" src="https://github.com/user-attachments/assets/bbb82ecd-5582-464e-8b6b-f47fe0ff1723" />
 
 
 # PROCEDURE:
@@ -84,7 +84,8 @@ You can also check connectivity between the PCs on different networks to ensure 
 •	Similarly, you can ping between other PCs (e.g., from PC2 to PC5) to verify network connective
  
 # OUTPUT
-<img width="1600" height="965" alt="WhatsApp Image 2026-12-09 at 11 08 51 AM" src="https://github.com/user-attachments/assets/fb21b052-de31-4315-94f0-fd87b599acc0" />
+<img width="1600" height="900" alt="WhatsApp Image 2026-12-20 at 6 04 34 PM" src="https://github.com/user-attachments/assets/60d74477-5dab-4732-a148-f0af0536afae" />
+
 
 
 
@@ -109,7 +110,7 @@ To connect computers in multiple networks using Open Shortest Path First Routing
 
 # NETWORK DIAGRAM
 
-<img width="1600" height="1026" alt="WhatsApp Image 2026-12-09 at 11 05 25 AM" src="https://github.com/user-attachments/assets/5e13b6be-5cfc-4009-af96-b457594cab7d" />
+<img width="2340" height="1379" alt="2" src="https://github.com/user-attachments/assets/bbb82ecd-5582-464e-8b6b-f47fe0ff1723" />
 
 # PROCEDURE
 STEP 1: Open a Packet Tracer Software.
@@ -123,8 +124,7 @@ STEP 10: Verify the connectivity between PC Terminals in different networks usin
 STEP 11: Check the routing table in Delhi router and Chennai router using show ip route command
 
 # OUTPUT
-<img width="1600" height="1158" alt="WhatsApp Image 2026-12-09 at 11 05 10 AM" src="https://github.com/user-attachments/assets/1cecc896-ad05-4f74-b06a-5175baffa969" />
-
+<img width="2340" height="1314" alt="WhatsApp Image 2026-12-09 at 10 36 16 AM" src="https://github.com/user-attachments/assets/a8a4901c-f567-4d02-b6df-592550b92f51" />
 
 
 # RESULT
